@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    {"id": "filters", "title": "Заменить фильтры вентиляции", "season": "spring", "area": "квартира", "priority": "high", "last_completed": "2025-04-10", "notes": "Сверить размер фильтра перед покупкой"},
+    {"id": "balcony", "title": "Осмотреть балкон и водоотвод", "season": "spring", "area": "балкон", "priority": "normal", "last_completed": "2026-03-02"},
+    {"id": "mosquito", "title": "Проверить москитные сетки", "season": "summer", "area": "окна", "priority": "low"},
+    {"id": "pipes", "title": "Изолировать наружные трубы", "season": "autumn", "area": "участок", "priority": "high"}
+  ]
+}
